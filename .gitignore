@@ -1,0 +1,11 @@
+# 환경변수 파일 (이메일 계정, API 키 등 민감 정보)
+ai_agent/config/*.env
+*.env
+.env
+
+# config 안의 파일은 모두 제외, 빈 폴더만 업로드 (.gitkeep)
+ai_agent/config/*
+!ai_agent/config/.gitkeep
+
+# Claude Code 개인 설정
+.claude/settings.local.json
